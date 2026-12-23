@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Example Portal Sign in</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f4f7; margin: 0; }
+    .banner { background: #fff3cd; color: #5c4400; padding: 12px; text-align: center; font-weight: bold; }
+    form { max-width: 340px; margin: 60px auto; background: #fff; padding: 28px; border-radius: 8px; }
+    input, button { width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box; }
+    button { background: #1d4ed8; color: #fff; border: 0; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="banner">HARMLESS DEMO PAGE for a student phishing-detection project. Do not enter real passwords. Nothing is sent anywhere.</div>
+  <!-- The next lines are deliberate warning signs for the detector to find. -->
+  <iframe src="about:blank" style="display:none"></iframe>
+  <script>eval("1 + 1");</script>
+  <form action="https://example.org/collect" method="post" onsubmit="return false">
+    <h2>Example Portal</h2>
+    <input type="text" placeholder="Email" />
+    <input type="password" placeholder="Password" />
+    <button>Sign in</button>
+  </form>
+</body>
+</html>
